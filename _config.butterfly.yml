@@ -1,10 +1,11 @@
-# Butterfly 主题配置（还原原站 youngblog.vercel.app）
+# Butterfly 主题配置（2026-12-18 优化：蓝色系呼应大肥鱼蓝发形象）
 # 完整默认配置见 node_modules/hexo-theme-butterfly/_config.yml
 
 nav:
   logo:
   display_title: true
-  fixed: false
+  display_post_title: true
+  fixed: true
 
 menu:
   首页: / || fas fa-home
@@ -17,25 +18,87 @@ menu:
 favicon: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
 avatar:
   img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-  effect: false
+  effect: true
 
 disable_top_img: false
 default_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-index_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-archive_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-tag_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-category_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+index_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+archive_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+tag_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+category_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+footer_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
 
-index_img:
-archive_img:
-tag_img:
-category_img:
+background: "#eef7fd"
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - https://picsum.photos/seed/youngblog-sea/1200/630
+    - https://picsum.photos/seed/youngblog-sky/1200/630
+    - https://picsum.photos/seed/youngblog-wave/1200/630
+
+error_404:
+  enable: true
+  subtitle: '页面游走了，回首页看看吧'
+  background: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+index_layout: 3
+index_post_content:
+  method: 2
+  length: 200
+
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href: https://github.com/young8321
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+related_post:
+  enable: true
+  limit: 6
+  date_type: created
+
+post_pagination: 1
+
+noticeOutdate:
+  enable: true
+  style: flat
+  limit_day: 365
+  position: top
+  message_prev: 距上次更新已
+  message_next: 天，内容可能已经过时，看看就好。
 
 footer:
   owner:
     enable: true
     since: 2024
-  custom_text:
+  custom_text: 龙华吧 · 三和大神的救赎
   copyright: true
 
 aside:
@@ -44,17 +107,21 @@ aside:
   button: true
   mobile: true
   position: right
+  display:
+    archive: true
+    tag: true
+    category: true
   card_author:
     enable: true
     description: 三和大神的救赎
     button:
-      enable: false
+      enable: true
       icon: fab fa-github
       text: Follow Me
       link: https://github.com/young8321
   card_announcement:
     enable: true
-    content: 博客重新开张，记录折腾服务器和日常。
+    content: 博客重新开张，记录折腾免费服务器和日常。蓝色是大肥鱼的颜色。
   card_recent_post:
     enable: true
     limit: 5
@@ -83,18 +150,24 @@ subtitle:
   enable: true
   effect: true
   loop: true
-  source:
+  source: false
+  sub:
     - 三和大神的救赎
     - 龙华吧
+    - 记录折腾免费服务器和日常
 
 social:
-  fab fa-github: https://github.com/young8321 || Github
+  fab fa-github: https://github.com/young8321 || Github || '#2f7fc1'
 
-highlight_theme: light
-highlight_copy: true
-highlight_lang: true
-highlight_shrink: false
-code_word_wrap: false
+code_blocks:
+  theme: light
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: true
 
 copy:
   enable: true
@@ -104,11 +177,11 @@ copy:
 
 search:
   use: local_search
-  placeholder:
+  placeholder: 搜点什么…
 
 local_search:
   enable: true
-  preload: false
+  preload: true
   CDN:
 
 translate:
@@ -119,19 +192,29 @@ translate:
   msgToTraditionalChinese: '繁'
   msgToSimplifiedChinese: '簡'
 
+readmode: true
+
 darkmode:
   enable: true
   button: true
-  autoChangeMode: false
-  start: 0
-  end: 24
+  autoChangeMode: 1
+  start: 18
+  end: 6
 
-lightbox: fancybox
-lazyload:
-  enable: false
+rightside_scroll_percent: true
+rightside_config_animation: true
+
+anchor:
+  auto_update: true
+  click_to_scroll: true
+
+photofigcaption: true
 
 wordcount:
-  enable: false
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
 
 runtime:
   enable: true
@@ -142,3 +225,85 @@ busuanzi:
   site_pv: true
   page_pv: true
 
+comments:
+  use:
+  text: true
+  lazyload: false
+  count: false
+  card_post_count: false
+
+theme_color:
+  enable: true
+  main: "#2f7fc1"
+  paginator: "#38b6d3"
+  button_hover: "#1f6fb2"
+  text_selection: "#7cc4f5"
+  link_color: "#2f7fc1"
+  meta_color: "#6b8aa5"
+  hr_color: "#a4d8fa"
+  code_foreground: "#1f6fb2"
+  code_background: "rgba(47, 127, 193, .08)"
+  toc_color: "#2f7fc1"
+  blockquote_padding_color: "#2f7fc1"
+  blockquote_background_color: "#2f7fc1"
+  scrollbar_color: "#7cc4f5"
+  meta_theme_color_light: "#eaf6ff"
+  meta_theme_color_dark: "#0b1c2c"
+
+category_ui: index
+tag_ui: index
+rounded_corners_ui: true
+text_align_justify: false
+
+mask:
+  header: true
+  footer: true
+
+preloader:
+  enable: true
+  source: 2
+  pace_css_url:
+
+enter_transitions: true
+display_mode: light
+
+beautify:
+  enable: true
+  field: post
+  title_prefix_icon: '\f5c4'
+  title_prefix_icon_color: '#2f7fc1'
+
+hr_icon:
+  enable: true
+  icon: '\f578'
+  icon_top: false
+
+canvas_nest:
+  enable: true
+  color: '47,127,193'
+  opacity: 0.45
+  zIndex: -1
+  count: 70
+  mobile: false
+
+lightbox: fancybox
+lazyload:
+  enable: true
+  field: site
+  placeholder:
+  blur: false
+
+pjax:
+  enable: true
+  exclude:
+
+snackbar:
+  enable: true
+  position: bottom-left
+  bg_light: '#2f7fc1'
+  bg_dark: '#123a5c'
+
+inject:
+  head:
+    - <link rel="stylesheet" href="/css/custom.css">
+  bottom:

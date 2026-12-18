@@ -1,0 +1,27 @@
+- class_name: 常用站点
+  class_desc: 平时折腾时常去的地方（占位，可改）
+  link_list:
+    - name: GitHub
+      link: https://github.com/young8321
+      avatar: https://www.google.com/s2/favicons?domain=github.com&sz=128
+      descr: 我的 GitHub，博客源码也在这
+    - name: Hexo
+      link: https://hexo.io/zh-cn/
+      avatar: https://www.google.com/s2/favicons?domain=hexo.io&sz=128
+      descr: 本站用的博客框架
+    - name: Butterfly 主题
+      link: https://butterfly.js.org/
+      avatar: https://www.google.com/s2/favicons?domain=butterfly.js.org&sz=128
+      descr: 本站用的主题，文档很全
+    - name: Vercel
+      link: https://vercel.com/
+      avatar: https://www.google.com/s2/favicons?domain=vercel.com&sz=128
+      descr: 本站部署在这里，推源码自动更新
+    - name: Cloudflare
+      link: https://www.cloudflare.com/zh-cn/
+      avatar: https://www.google.com/s2/favicons?domain=cloudflare.com&sz=128
+      descr: DNS 和隧道，折腾节点常用
+
+- class_name: 朋友们
+  class_desc: 以后慢慢补，想交换友链在 GitHub 找我
+  link_list: []

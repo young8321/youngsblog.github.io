@@ -1,0 +1,87 @@
+/* Young 博客自定义样式：蓝色系，呼应大肥鱼蓝发形象 */
+:root {
+  --young-blue: #2f7fc1;
+  --young-blue-deep: #1f6fb2;
+  --young-blue-light: #7cc4f5;
+  --young-blue-pale: #eaf6ff;
+}
+
+/* 首页/页头遮罩加一层蓝色渐变，让封面图和蓝色主题融在一起 */
+#page-header::before {
+  background: linear-gradient(180deg, rgba(18, 58, 92, .35), rgba(47, 127, 193, .45));
+}
+#page-header.full_page::before,
+#page-header.post-bg::before {
+  background: linear-gradient(180deg, rgba(11, 28, 44, .25), rgba(31, 111, 178, .55));
+}
+#site-title, #site-subtitle {
+  text-shadow: 0 2px 14px rgba(11, 28, 44, .55);
+}
+
+/* 文章卡片：悬停上浮 + 蓝色阴影 */
+.recent-post-item, .aside-card, #post, #page, #archive, #tag, #category {
+  border-radius: 14px;
+}
+.recent-post-item {
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.recent-post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(47, 127, 193, .22);
+}
+.recent-post-item .post_cover img {
+  transition: transform .4s ease;
+}
+.recent-post-item:hover .post_cover img {
+  transform: scale(1.06);
+}
+
+/* 链接与标题悬停 */
+a:hover { color: var(--young-blue-deep); }
+.article-title:hover, .recent-post-info .article-title:hover {
+  color: var(--young-blue);
+}
+
+/* 引用块浅蓝底 */
+#article-container blockquote {
+  background: var(--young-blue-pale);
+  border-radius: 0 10px 10px 0;
+}
+[data-theme='dark'] #article-container blockquote {
+  background: rgba(47, 127, 193, .14);
+}
+
+/* 选中文字 */
+::selection {
+  background: var(--young-blue-light);
+  color: #0b1c2c;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--young-blue-light), var(--young-blue));
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track { background: transparent; }
+
+/* 头像蓝圈 */
+.avatar-img {
+  border: 3px solid var(--young-blue-light);
+  box-shadow: 0 4px 18px rgba(47, 127, 193, .35);
+}
+
+/* 标签云悬停 */
+.card-tag-cloud a:hover {
+  background: var(--young-blue);
+  color: #fff !important;
+  border-radius: 6px;
+}
+
+/* 移动端：标题字号收一点，卡片间距紧一点 */
+@media screen and (max-width: 768px) {
+  #site-title { font-size: 1.9em; }
+  #site-subtitle { font-size: 1em; }
+  .recent-post-item { margin-bottom: 16px; }
+  #aside-content { padding: 0 4px; }
+}
