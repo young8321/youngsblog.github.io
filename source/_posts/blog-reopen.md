@@ -2,7 +2,7 @@
 title: 博客重新开张
 date: 2026-12-18 14:40:00
 description: 放了两年多的博客今天重新开张。以后记录折腾免费服务器的经过和日常碎碎念。
-cover: /img/hero.jpg
+cover: https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200&q=80&auto=format&fit=crop
 sticky: 100
 tags:
   - 日常
