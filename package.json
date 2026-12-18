@@ -20,7 +20,7 @@
   "name": "hexo-site",
   "private": true,
   "scripts": {
-    "build": "node -e \"require('fs').writeFileSync('source/video/hero.mp4',Buffer.from(require('fs').readFileSync('assets/hero.mp4.b64','utf8'),'base64'))\" && hexo generate",
+    "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"
