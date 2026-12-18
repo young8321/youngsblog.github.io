@@ -1,0 +1,144 @@
+# Butterfly 主题配置（还原原站 youngblog.vercel.app）
+# 完整默认配置见 node_modules/hexo-theme-butterfly/_config.yml
+
+nav:
+  logo:
+  display_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  时间轴: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  友链: /link/ || fas fa-link
+  关于: /about/ || fas fa-heart
+
+favicon: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+avatar:
+  img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+  effect: false
+
+disable_top_img: false
+default_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+index_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+archive_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+tag_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+category_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+
+index_img:
+archive_img:
+tag_img:
+category_img:
+
+footer:
+  owner:
+    enable: true
+    since: 2024
+  custom_text:
+  copyright: true
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description: 三和大神的救赎
+    button:
+      enable: false
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/young8321
+  card_announcement:
+    enable: true
+    content: 博客重新开张，记录折腾服务器和日常。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+    sort_order:
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 40
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    sort_order:
+
+subtitle:
+  enable: true
+  effect: true
+  loop: true
+  source:
+    - 三和大神的救赎
+    - 龙华吧
+
+social:
+  fab fa-github: https://github.com/young8321 || Github
+
+highlight_theme: light
+highlight_copy: true
+highlight_lang: true
+highlight_shrink: false
+code_word_wrap: false
+
+copy:
+  enable: true
+  copyright:
+    enable: false
+    limit_count: 50
+
+search:
+  use: local_search
+  placeholder:
+
+local_search:
+  enable: true
+  preload: false
+  CDN:
+
+translate:
+  enable: true
+  default: zh-CN
+  defaultEncoding: 2
+  translateDelay: 0
+  msgToTraditionalChinese: '繁'
+  msgToSimplifiedChinese: '簡'
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+  start: 0
+  end: 24
+
+lightbox: fancybox
+lazyload:
+  enable: false
+
+wordcount:
+  enable: false
+
+runtime:
+  enable: true
+  launch_time: 2024/03/07 00:00:00
+
+busuanzi:
+  site_uv: true
+  site_pv: true
+  page_pv: true
+
