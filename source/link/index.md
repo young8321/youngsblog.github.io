@@ -11,7 +11,7 @@ description: 常用站点和朋友们的链接。
 
 本站信息（交换友链时可用）：
 
-- 名称：Young - 龙华吧
+- 名称：大肥鱼的小窝
 - 地址：https://youngblog.vercel.app/
-- 描述：三和大神的救赎
+- 描述：和杨一起折腾
 - 头像：https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
