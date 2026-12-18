@@ -20,7 +20,7 @@
   "name": "hexo-site",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
+    "build": "mkdir -p source/img && base64 -d assets/hero.jpg.b64 > source/img/hero.jpg && base64 -d assets/avatar.jpg.b64 > source/img/avatar.jpg && hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "server": "hexo server"

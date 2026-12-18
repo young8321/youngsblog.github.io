@@ -17,16 +17,16 @@ menu:
 
 favicon: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
 avatar:
-  img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+  img: /img/avatar.jpg
   effect: true
 
 disable_top_img: false
-default_top_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-index_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-archive_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-tag_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-category_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
-footer_img: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+default_top_img: /img/hero.jpg
+index_img: /img/hero.jpg
+archive_img: /img/hero.jpg
+tag_img: /img/hero.jpg
+category_img: /img/hero.jpg
+footer_img: /img/hero.jpg
 
 background: "#eef7fd"
 
@@ -42,7 +42,7 @@ cover:
 error_404:
   enable: true
   subtitle: '页面游走了，回首页看看吧'
-  background: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+  background: /img/hero.jpg
 
 post_meta:
   page:

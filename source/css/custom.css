@@ -90,3 +90,7 @@ a:hover { color: var(--young-blue-deep); }
 #page-header.full_page::before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(10,40,70,.25),rgba(10,40,70,.45));z-index:1;pointer-events:none}
 #page-header.full_page #nav,#page-header.full_page #site-info{position:relative;z-index:2}
 #site-title,#site-subtitle{text-shadow:0 2px 12px rgba(0,30,60,.55)}
+/* 大肥鱼 hero：人物偏右，标题区轻遮罩 */
+#page-header.full_page{background-position:72% center!important}
+#page-header.full_page::before{background:linear-gradient(90deg,rgba(8,38,72,.42),rgba(8,38,72,.12) 55%,rgba(8,38,72,0) 78%)}
+@media screen and (max-width:768px){#page-header.full_page{background-position:82% center!important}}
