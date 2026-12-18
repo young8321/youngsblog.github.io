@@ -2,7 +2,7 @@
 title: 博客重建上线：Hexo + Butterfly + Vercel 自动部署
 date: 2026-12-18 15:10:00
 description: 旧仓库里只剩生成好的静态文件，源码找不回来了。照着原站把 Hexo + Butterfly 源码重建一遍，推到 GitHub，Vercel 自动构建部署，顺手换上蓝色主题。
-cover: https://picsum.photos/seed/youngblog-rebuild/1200/630
+cover: /img/hero.jpg
 tags:
   - 博客
   - Hexo

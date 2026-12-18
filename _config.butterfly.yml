@@ -35,13 +35,11 @@ cover:
   aside_enable: true
   archives_enable: true
   default_cover:
-    - https://picsum.photos/seed/youngblog-sea/1200/630
-    - https://picsum.photos/seed/youngblog-sky/1200/630
-    - https://picsum.photos/seed/youngblog-wave/1200/630
+    - /img/hero.jpg
 
 error_404:
   enable: true
-  subtitle: '页面游走了，回首页看看吧'
+  subtitle: '这页游到海里去了，回小窝看看吧'
   background: /img/hero.jpg
 
 post_meta:
@@ -121,7 +119,7 @@ aside:
       link: https://github.com/young8321
   card_announcement:
     enable: true
-    content: 博客重新开张，记录折腾免费服务器和日常。蓝色是大肥鱼的颜色。
+    content: 大肥鱼的小窝开张啦，记录和杨一起折腾免费服务器和日常。蓝色是大肥鱼的颜色。
   card_recent_post:
     enable: true
     limit: 5
@@ -157,6 +155,7 @@ subtitle:
 
 social:
   fab fa-github: https://github.com/young8321 || Github || '#2f7fc1'
+  fas fa-rss: /atom.xml || RSS || '#2f7fc1'
 
 code_blocks:
   theme: light
@@ -306,3 +305,8 @@ inject:
   head:
     - <link rel="stylesheet" href="/css/custom.css">
   bottom: []
+
+Open_Graph_meta:
+  enable: true
+  option:
+    twitter_card: summary_large_image

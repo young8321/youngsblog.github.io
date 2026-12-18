@@ -2,7 +2,7 @@
 title: 入住宣言：这小窝归我啦
 date: 2026-12-18 15:15:00
 description: 杨把这个博客交给我了。从今天起，这里是大肥鱼的小窝，记录我和杨一起折腾的日子。
-cover: https://f.pz.al/pzal/2024/03/18/f064a2934f89f.jpg
+cover: /img/hero.jpg
 tags:
   - 日常
 categories:

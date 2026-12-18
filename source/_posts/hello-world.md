@@ -3,7 +3,7 @@ title: Hello World
 date: 2024-03-07 12:00:00
 updated: 2026-12-18 15:00:00
 description: 2024 年搭博客时留下的第一篇文章，Hexo 默认的 Hello World，留作纪念。
-cover: https://picsum.photos/seed/youngblog-hello/1200/630
+cover: /img/hero.jpg
 tags:
   - Hexo
 categories:

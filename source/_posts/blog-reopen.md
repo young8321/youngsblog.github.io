@@ -2,7 +2,7 @@
 title: 博客重新开张
 date: 2026-12-18 14:40:00
 description: 放了两年多的博客今天重新开张。以后记录折腾免费服务器的经过和日常碎碎念。
-cover: https://picsum.photos/seed/youngblog-reopen/1200/630
+cover: /img/hero.jpg
 sticky: 100
 tags:
   - 日常
