@@ -1,1 +1,29 @@
-{"dependencies":{"hexo":"^7.3.0","hexo-generator-archive":"^2.0.0","hexo-generator-category":"^2.0.0","hexo-generator-index":"^4.0.0","hexo-generator-search":"^2.4.3","hexo-generator-tag":"^2.0.0","hexo-renderer-ejs":"^2.0.0","hexo-renderer-marked":"^7.0.0","hexo-renderer-pug":"^3.0.0","hexo-renderer-stylus":"^3.0.1","hexo-server":"^3.0.0","hexo-theme-butterfly":"^5.3.5","hexo-wordcount":"^6.0.1"},"hexo":{"version":"7.3.0"},"name":"hexo-site","private":true,"scripts":{"build":"hexo generate","clean":"hexo clean","deploy":"hexo deploy","server":"hexo server"},"version":"0.0.0"}
+{
+  "dependencies": {
+    "hexo": "^7.3.0",
+    "hexo-generator-archive": "^2.0.0",
+    "hexo-generator-category": "^2.0.0",
+    "hexo-generator-index": "^4.0.0",
+    "hexo-generator-search": "^2.4.3",
+    "hexo-generator-tag": "^2.0.0",
+    "hexo-renderer-ejs": "^2.0.0",
+    "hexo-renderer-marked": "^7.0.0",
+    "hexo-renderer-pug": "^3.0.0",
+    "hexo-renderer-stylus": "^3.0.1",
+    "hexo-server": "^3.0.0",
+    "hexo-theme-butterfly": "^5.3.5",
+    "hexo-wordcount": "^6.0.1"
+  },
+  "hexo": {
+    "version": "7.3.0"
+  },
+  "name": "hexo-site",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"require('fs').writeFileSync('source/video/hero.mp4',Buffer.from(require('fs').readFileSync('source/video/hero.mp4.b64','utf8'),'base64'))\" && hexo generate",
+    "clean": "hexo clean",
+    "deploy": "hexo deploy",
+    "server": "hexo server"
+  },
+  "version": "0.0.0"
+}
