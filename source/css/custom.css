@@ -85,3 +85,7 @@ a:hover { color: var(--young-blue-deep); }
   .recent-post-item { margin-bottom: 16px; }
   #aside-content { padding: 0 4px; }
 }
+#page-header.full_page{position:relative;overflow:hidden}
+#hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:0}
+#page-header.full_page::before{content:'';position:absolute;inset:0;background:rgba(10,40,70,.35);z-index:1}
+#page-header.full_page #nav,#page-header.full_page #site-info{position:relative;z-index:2}

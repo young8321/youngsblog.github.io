@@ -306,3 +306,4 @@ inject:
   head:
     - <link rel="stylesheet" href="/css/custom.css">
   bottom:
+    - <script src="/js/hero-video.js"></script>
